@@ -34,3 +34,12 @@ map('v', 'K', ":m '<-2<CR>gv=gv", opts)
 -- Буферы (предыдущий/следующий)
 map('n', '<S-Tab>', '<cmd>bprev<CR>', opts)
 map('n', '<Tab>', '<cmd>bnext<CR>', opts)
+
+-- Runners (ленивая загрузка)
+map("n", "<leader>rr", function()
+    require("config.runner_ui").select_runner()
+end, { desc = "Run: Select runner" })
+
+map("n", "<leader>rl", function()
+    require("config.runner_ui").rerun_last()
+end, { desc = "Run: Last runner" })
