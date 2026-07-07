@@ -43,3 +43,8 @@ end, { desc = "Run: Select runner" })
 map("n", "<leader>rl", function()
     require("config.runner_ui").rerun_last()
 end, { desc = "Run: Last runner" })
+
+-- Build system
+map("n", "<leader>rb", function() 
+    require("config.build").build() 
+end, { desc = "Build: Run build config" })

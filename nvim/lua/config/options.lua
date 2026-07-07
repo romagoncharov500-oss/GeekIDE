@@ -1,6 +1,9 @@
 -- Базовые опции редактора
 local opt = vim.opt
 
+-- Формат файлов
+opt.fileformats = "unix,dos"
+
 -- Номера строк
 opt.number = true              -- показывать номер текущей строки
 opt.relativenumber = true      -- относительные номера (удобно для прыжков)
